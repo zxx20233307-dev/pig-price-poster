@@ -1,0 +1,157 @@
+{
+  "poster": {
+    "mainTitle": "新鲜好肉 优质实惠",
+    "subTitle": "品质保证 · 新鲜直供 · 配送到家 · 服务到家",
+    "checkTags": ["新鲜直供", "品质保证", "价格实惠", "品类齐全", "可定制产品", "深加工服务"],
+    "images": {
+      "heroLeft": "",
+      "heroRight": "",
+      "midBanner": "",
+      "bottomLeft": "",
+      "bottomRight": ""
+    }
+  },
+  "categories": [
+    {
+      "id": "baitiao",
+      "name": "鲜猪中温白条",
+      "headerColor": "#c8281f",
+      "items": [
+        { "name": "四级", "price": 14.3, "unit": "kg" },
+        { "name": "三级", "price": 14.4, "unit": "kg" },
+        { "name": "特一、二级", "price": 14.4, "unit": "kg" }
+      ]
+    },
+    {
+      "id": "duan",
+      "name": "鲜段类",
+      "headerColor": "#e07b1f",
+      "items": [
+        { "name": "前段", "price": 13.2, "unit": "kg" },
+        { "name": "后腿", "price": 12.3, "unit": "kg" },
+        { "name": "中后段", "price": 15.3, "unit": "kg" },
+        { "name": "中段", "price": 17.7, "unit": "kg" }
+      ]
+    },
+    {
+      "id": "jingrou",
+      "name": "鲜精肉类",
+      "headerColor": "#3d9a5c",
+      "items": [
+        { "name": "带皮去骨前腿肉", "price": 12.6, "unit": "kg" },
+        { "name": "带皮去骨后腿肉", "price": 13, "unit": "kg" },
+        { "name": "1号精瘦肉", "price": 18.5, "unit": "kg" },
+        { "name": "3号里脊肉", "price": 16.5, "unit": "kg" },
+        { "name": "3号带皮里脊肉", "price": 12.6, "unit": "kg" },
+        { "name": "4号精瘦肉", "price": 16.5, "unit": "kg" },
+        { "name": "5号精瘦肉", "price": 28, "unit": "kg" },
+        { "name": "带皮五花", "price": 13.5, "unit": "kg" },
+        { "name": "带皮精五花", "price": 15, "unit": "kg" },
+        { "name": "脊膘", "price": 8.7, "unit": "kg" },
+        { "name": "脊膘皮", "price": 6.7, "unit": "kg" },
+        { "name": "猪前腿块皮", "price": 3, "unit": "kg" },
+        { "name": "精碎肉A90%", "price": 13.5, "unit": "kg", "note": "馅" },
+        { "name": "精碎肉30%", "price": 9.5, "unit": "kg", "note": "馅" }
+      ]
+    },
+    {
+      "id": "paigu",
+      "name": "鲜排骨类",
+      "headerColor": "#2f5fa8",
+      "items": [
+        { "name": "前排", "price": 18.5, "unit": "kg" },
+        { "name": "无颈前排", "price": 21.2, "unit": "kg" },
+        { "name": "通排", "price": 27, "unit": "kg" },
+        { "name": "去颈去尾通排", "price": 33, "unit": "kg" },
+        { "name": "腰排", "price": 29.7, "unit": "kg" },
+        { "name": "肋排块", "price": 35, "unit": "kg" },
+        { "name": "精肋排", "price": 50, "unit": "kg" }
+      ],
+      "subsection": {
+        "title": "推广",
+        "items": [
+          { "name": "鲜猪胸软骨", "price": 15.5, "unit": "kg" },
+          { "name": "鲜猪村骨", "price": 22, "unit": "kg" },
+          { "name": "鲜猪多肉颈骨", "price": 9, "unit": "kg" },
+          { "name": "鲜单边脊骨", "price": 10.5, "unit": "kg" },
+          { "name": "脊骨多肉", "price": 11, "unit": "kg" },
+          { "name": "脊骨加宽多肉", "price": 12.3, "unit": "kg" },
+          { "name": "扇子骨+前腿骨带肉30%", "price": 8, "unit": "kg" },
+          { "name": "尾叉骨+后腿骨带肉40%", "price": 8, "unit": "kg" },
+          { "name": "带肉40%腿骨", "price": 8, "unit": "kg", "note": "牧原" },
+          { "name": "带肉尾叉骨", "price": 8.5, "unit": "kg", "note": "牧原" },
+          { "name": "带肉30%的肘子骨", "price": 7.5, "unit": "kg" }
+        ]
+      }
+    },
+    {
+      "id": "huodong",
+      "name": "活动特惠",
+      "headerColor": "#d0201a",
+      "items": [
+        { "name": "鲜猪肝", "price": 4.5, "unit": "kg", "tag": "活动" },
+        { "name": "鲜猪心", "price": 7.6, "unit": "kg" },
+        { "name": "沙肝", "price": 1.5, "unit": "kg" },
+        { "name": "大肠全熟五香味", "price": 25.5, "unit": "jin", "tag": "活动" },
+        { "name": "背皮", "price": 6.7, "unit": "kg" },
+        { "name": "鲜连肝肺一套", "price": 60, "unit": "flat" }
+      ]
+    },
+    {
+      "id": "fuchan",
+      "name": "副产类",
+      "headerColor": "#e8821e",
+      "items": [
+        { "name": "鲜精蹄彩包", "price": 28, "unit": "kg" },
+        { "name": "鲜精蹄", "price": 27.7, "unit": "kg" },
+        { "name": "鲜猪头", "price": 11.9, "unit": "kg" },
+        { "name": "鲜无耳猪头", "price": 8.8, "unit": "kg" },
+        { "name": "鲜猪中尾", "price": 46.7, "unit": "kg" },
+        { "name": "鲜猪耳条", "price": 37.5, "unit": "kg" },
+        { "name": "鲜猪口条", "price": 15.2, "unit": "kg" },
+        { "name": "鲜猪罗隔", "price": 31, "unit": "kg" },
+        { "name": "鲜漂烫大肠", "price": 20.5, "unit": "kg" },
+        { "name": "鲜猪肚", "price": 31.5, "unit": "kg" },
+        { "name": "鲜舌根肉", "price": 7.5, "unit": "kg" },
+        { "name": "鲜猪中尾", "price": 46.5, "unit": "kg" },
+        { "name": "鲜猪板油", "price": 7.4, "unit": "kg" },
+        { "name": "冻舌根肉", "price": 5.6, "unit": "kg" }
+      ]
+    },
+    {
+      "id": "dongpin",
+      "name": "冻品类",
+      "headerColor": "#6b3fa0",
+      "items": [
+        { "name": "冻精肋排加厚", "price": 34, "unit": "kg" },
+        { "name": "冻猪精前蹄", "price": 33.5, "unit": "kg" },
+        { "name": "冻猪胸脆骨", "price": 6, "unit": "jin" }
+      ]
+    },
+    {
+      "id": "qinyu",
+      "name": "禽类 · 鱼类",
+      "headerColor": "#2f9e5c",
+      "items": [
+        { "name": "鲜鸡大胸", "price": 9.5, "unit": "kg" },
+        { "name": "鲜鸡排腿", "price": 9.5, "unit": "kg" },
+        { "name": "大鱼块", "price": 5.75, "unit": "jin", "note": "南湾鱼" },
+        { "name": "强英鸭翅根", "price": 45, "unit": "piece" },
+        { "name": "强英鸭边腿", "price": 32, "unit": "piece", "note": "1x7" }
+      ]
+    }
+  ],
+  "footer": {
+    "hoursNote": "注：每日下午五点前报货回信息。",
+    "deliveryNote": "配送到家服务！新鲜直达 · 省心省力",
+    "surchargeNotes": [
+      "前后腿去肘子加0.0元/公斤",
+      "白条去肘子加0.1元/公斤",
+      "深加工类产品加0.5元/公斤"
+    ],
+    "customNote": "可根据客户需求定制产品",
+    "companyName": "巨龙鹏来",
+    "phone": "13507688362",
+    "bottomSlogan": "商水牧原指定巨龙鹏来为特约合作伙伴"
+  }
+}

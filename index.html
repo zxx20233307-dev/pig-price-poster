@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>猪肉报价海报生成系统</title>
+
+  <!-- 全局样式 -->
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- html2canvas：用于把右侧海报区域导出成 PNG 图片 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+  <div class="app-wrap">
+
+    <!-- ============ 左侧：价格编辑区（面向中老年，操作极简） ============ -->
+    <aside class="left-panel">
+
+      <header class="left-header">
+        <h1>猪肉报价 · 价格编辑</h1>
+        <p class="left-header-sub">改数字 → 点保存 → 右边海报立刻更新</p>
+      </header>
+
+      <!-- 操作按钮：字大、按钮大，方便长辈点击 -->
+      <div class="action-bar">
+        <button id="btnSave" class="btn btn-primary">💾 保存价格</button>
+        <button id="btnReset" class="btn btn-secondary">↺ 重置价格</button>
+        <button id="btnHistory" class="btn btn-secondary">🕘 修改历史</button>
+        <button id="btnExport" class="btn btn-export">📤 导出海报图片</button>
+      </div>
+
+      <!-- 保存/校验提示条 -->
+      <div id="saveTip" class="save-tip"></div>
+
+      <!-- 价格表单：滚动区域，按分类分组展示 -->
+      <div id="priceForm" class="price-form"></div>
+
+      <!-- 底部信息（联系电话/备注）编辑区 -->
+      <div id="footerForm" class="footer-form"></div>
+
+      <!-- 海报装饰图片（可选：不上传则自动使用内置插画） -->
+      <details class="image-form" id="imageFormWrap">
+        <summary class="image-summary">🖼️ 海报图片设置（可选，点击展开）</summary>
+        <p class="image-hint">不上传也没关系，海报会自动使用内置的猪/肉/餐盘小插画。想用真实照片更好看，可以在这里替换。</p>
+        <div id="imageForm"></div>
+      </details>
+
+    </aside>
+
+    <!-- ============ 右侧：海报实时预览区 ============ -->
+    <main class="right-panel">
+      <div class="preview-toolbar">
+        <span class="preview-title">海报实时预览</span>
+        <span class="preview-hint">左侧修改价格后自动刷新</span>
+      </div>
+
+      <div class="preview-scroll">
+        <!-- posterSheet 就是导出图片时截图的目标 -->
+        <div id="posterSheet" class="poster-sheet">
+          <div id="posterCanvas"></div>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ============ 历史记录弹层 ============ -->
+  <div id="historyModal" class="modal-mask">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span>价格修改历史</span>
+        <button id="btnCloseHistory" class="btn-close">✕</button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+      <div class="modal-footer">
+        <button id="btnClearHistory" class="btn btn-secondary">清空历史记录</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 依赖脚本：注意加载顺序（后面的模块依赖前面的模块） ============ -->
+  <script src="./storageManager.js"></script>
+  <script src="./historyManager.js"></script>
+  <script src="./priceManager.js"></script>
+  <script src="./posterTemplate.js"></script>
+  <script src="./posterEngine.js"></script>
+  <script src="./exportManager.js"></script>
+  <script src="./app.js"></script>
+
+</body>
+</html>
